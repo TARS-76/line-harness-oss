@@ -17,7 +17,7 @@
     "@line-crm/line-sdk": "workspace:*",
     "@line-crm/shared": "workspace:*",
     "@line-harness/update-engine": "workspace:*",
-    "hono": "^4.6.0",
+    "hono": "^4.13.16",
     "react": "^19.0.0",
     "react-dom": "^19.0.0"
   },
